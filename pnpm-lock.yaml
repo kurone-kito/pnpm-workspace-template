@@ -4,6 +4,8 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+packageExtensionsChecksum: sha256-upvlBY2yGnX6xPPBMb+4zXwjQ9DyY/F2/II7ZX0dNP0=
+
 importers:
 
   .:
@@ -104,10 +106,10 @@ importers:
     devDependencies:
       '@kurone-kito/typescript-config':
         specifier: ^0.22.0
-        version: 0.22.0(typescript@6.0.3)
+        version: 0.22.0(typescript@7.1.2)
       '@kurone-kito/vite-lib-config':
         specifier: ^0.22.0
-        version: 0.22.0(@microsoft/api-extractor@7.52.8(@types/node@24.0.10))(@types/node@24.0.10)(esbuild@0.27.7)(jiti@2.7.0)(rolldown@1.6.0)(rollup@4.62.2)(terser@5.43.1)(typescript@6.0.3)(yaml@2.8.0)
+        version: 0.22.0(@microsoft/api-extractor@7.52.8(@types/node@24.0.10))(@types/node@24.0.10)(esbuild@0.27.7)(jiti@2.7.0)(rolldown@1.6.0)(rollup@4.62.2)(terser@5.43.1)(typescript@7.1.2)(yaml@2.8.0)
       '@vitest/coverage-v8':
         specifier: ^5.1.2
         version: 5.1.2(vitest@5.1.2)
@@ -115,8 +117,8 @@ importers:
         specifier: ^5.0.0
         version: 5.0.0
       typescript:
-        specifier: ~6.0.3
-        version: 6.0.3
+        specifier: ~7.1.2
+        version: 7.1.2
       vite:
         specifier: ^8.4.6
         version: 8.4.6(@types/node@24.0.10)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.43.1)(yaml@2.8.0)
@@ -2113,6 +2115,10 @@ packages:
     engines: {node: '>=16.20.0'}
     cpu: [x64]
     os: [win32]
+
+  '@typescript/typescript6@6.0.2':
+    resolution: {integrity: sha512-mbCddXd+jm7hfx7w2YU64/Av4/NqqeG3GoRZgxPcgoTxYjhrcfJRw9ULch71SS4G+Q3bOXFhRvPqjguN0Hyp5w==}
+    hasBin: true
 
   '@ungap/structured-clone@1.3.0':
     resolution: {integrity: sha512-WmoN8qaIAo7WTYWbAZuG8PYEhn5fkz7dZrqTBZ7dtt//lL2Gwms1IcnQ5yHqjDfX8Ft5j4YzDM23f87zBfDe9g==}
@@ -6801,42 +6807,9 @@ snapshots:
     optionalDependencies:
       xsea: 0.1.0
 
-  '@kurone-kito/typescript-config@0.22.0(typescript@6.0.3)':
-    optionalDependencies:
-      typescript: 6.0.3
-
   '@kurone-kito/typescript-config@0.22.0(typescript@7.1.2)':
     optionalDependencies:
       typescript: 7.1.2
-
-  '@kurone-kito/vite-lib-config@0.22.0(@microsoft/api-extractor@7.52.8(@types/node@24.0.10))(@types/node@24.0.10)(esbuild@0.27.7)(jiti@2.7.0)(rolldown@1.6.0)(rollup@4.62.2)(terser@5.43.1)(typescript@6.0.3)(yaml@2.8.0)':
-    dependencies:
-      lodash-es: 4.18.1
-      shebang-regex: 4.0.0
-      type-fest: 5.10.0
-      vite: 8.4.6(@types/node@24.0.10)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.43.1)(yaml@2.8.0)
-      vite-plugin-dts: 5.1.2(@microsoft/api-extractor@7.52.8(@types/node@24.0.10))(esbuild@0.27.7)(rolldown@1.6.0)(rollup@4.62.2)(typescript@6.0.3)(vite@8.4.6(@types/node@24.0.10)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.43.1)(yaml@2.8.0))
-    transitivePeerDependencies:
-      - '@microsoft/api-extractor'
-      - '@rspack/core'
-      - '@types/node'
-      - '@vitejs/devtools'
-      - '@vue/language-core'
-      - esbuild
-      - jiti
-      - less
-      - rolldown
-      - rollup
-      - sass
-      - sass-embedded
-      - stylus
-      - sugarss
-      - supports-color
-      - terser
-      - tsx
-      - typescript
-      - webpack
-      - yaml
 
   '@kurone-kito/vite-lib-config@0.22.0(@microsoft/api-extractor@7.52.8(@types/node@24.0.10))(@types/node@24.0.10)(esbuild@0.27.7)(jiti@2.7.0)(rolldown@1.6.0)(rollup@4.62.2)(terser@5.43.1)(typescript@7.1.2)(yaml@2.8.0)':
     dependencies:
@@ -7745,6 +7718,10 @@ snapshots:
   '@typescript/typescript-win32-x64@7.1.2':
     optional: true
 
+  '@typescript/typescript6@6.0.2':
+    dependencies:
+      '@typescript/old': typescript@6.0.3
+
   '@ungap/structured-clone@1.3.0': {}
 
   '@vercel/nft@0.29.4(rollup@4.62.2)':
@@ -7843,15 +7820,6 @@ snapshots:
     dependencies:
       '@volar/source-map': 2.4.36
 
-  '@volar/language-service@2.4.36(typescript@6.0.3)':
-    dependencies:
-      '@volar/language-core': 2.4.36
-      vscode-languageserver-protocol: 3.18.7
-      vscode-languageserver-textdocument: 1.0.12
-      vscode-uri: 3.1.0
-    optionalDependencies:
-      typescript: 6.0.3
-
   '@volar/language-service@2.4.36(typescript@7.1.2)':
     dependencies:
       '@volar/language-core': 2.4.36
@@ -7862,15 +7830,6 @@ snapshots:
       typescript: 7.1.2
 
   '@volar/source-map@2.4.36': {}
-
-  '@volar/typescript@2.4.36(typescript@6.0.3)':
-    dependencies:
-      '@volar/language-core': 2.4.36
-      '@volar/language-service': 2.4.36(typescript@6.0.3)
-      path-browserify: 1.0.1
-      vscode-uri: 3.1.0
-    optionalDependencies:
-      typescript: 6.0.3
 
   '@volar/typescript@2.4.36(typescript@7.1.2)':
     dependencies:
@@ -11376,30 +11335,10 @@ snapshots:
     dependencies:
       normalize-path: 2.1.1
 
-  unplugin-dts@1.1.2(@microsoft/api-extractor@7.52.8(@types/node@24.0.10))(esbuild@0.27.7)(rolldown@1.6.0)(rollup@4.62.2)(typescript@6.0.3)(vite@8.4.6(@types/node@24.0.10)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.43.1)(yaml@2.8.0)):
-    dependencies:
-      '@rollup/pluginutils': 5.2.0(rollup@4.62.2)
-      '@volar/typescript': 2.4.36(typescript@6.0.3)
-      compare-versions: 6.1.1
-      debug: 4.4.3
-      glob-to-regexp: 0.4.1
-      kolorist: 1.8.0
-      local-pkg: 1.1.1
-      magic-string: 0.30.21
-      typescript: 6.0.3
-      unplugin: 2.3.5
-    optionalDependencies:
-      '@microsoft/api-extractor': 7.52.8(@types/node@24.0.10)
-      esbuild: 0.27.7
-      rolldown: 1.6.0
-      rollup: 4.62.2
-      vite: 8.4.6(@types/node@24.0.10)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.43.1)(yaml@2.8.0)
-    transitivePeerDependencies:
-      - supports-color
-
   unplugin-dts@1.1.2(@microsoft/api-extractor@7.52.8(@types/node@24.0.10))(esbuild@0.27.7)(rolldown@1.6.0)(rollup@4.62.2)(typescript@7.1.2)(vite@8.4.6(@types/node@24.0.10)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.43.1)(yaml@2.8.0)):
     dependencies:
       '@rollup/pluginutils': 5.2.0(rollup@4.62.2)
+      '@typescript/typescript6': 6.0.2
       '@volar/typescript': 2.4.36(typescript@7.1.2)
       compare-versions: 6.1.1
       debug: 4.4.3
@@ -11586,22 +11525,6 @@ snapshots:
       - uploadthing
       - xml2js
       - yaml
-
-  vite-plugin-dts@5.1.2(@microsoft/api-extractor@7.52.8(@types/node@24.0.10))(esbuild@0.27.7)(rolldown@1.6.0)(rollup@4.62.2)(typescript@6.0.3)(vite@8.4.6(@types/node@24.0.10)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.43.1)(yaml@2.8.0)):
-    dependencies:
-      unplugin-dts: 1.1.2(@microsoft/api-extractor@7.52.8(@types/node@24.0.10))(esbuild@0.27.7)(rolldown@1.6.0)(rollup@4.62.2)(typescript@6.0.3)(vite@8.4.6(@types/node@24.0.10)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.43.1)(yaml@2.8.0))
-    optionalDependencies:
-      '@microsoft/api-extractor': 7.52.8(@types/node@24.0.10)
-      rollup: 4.62.2
-      vite: 8.4.6(@types/node@24.0.10)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.43.1)(yaml@2.8.0)
-    transitivePeerDependencies:
-      - '@rspack/core'
-      - '@vue/language-core'
-      - esbuild
-      - rolldown
-      - supports-color
-      - typescript
-      - webpack
 
   vite-plugin-dts@5.1.2(@microsoft/api-extractor@7.52.8(@types/node@24.0.10))(esbuild@0.27.7)(rolldown@1.6.0)(rollup@4.62.2)(typescript@7.1.2)(vite@8.4.6(@types/node@24.0.10)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.43.1)(yaml@2.8.0)):
     dependencies:
