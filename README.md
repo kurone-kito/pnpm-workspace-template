@@ -43,13 +43,13 @@ When you want to create a non-monorepo project, you should use the
 ## System Requirements
 
 - Node.js: Any of the following versions
-  - Iron LTS (`^20.11.x`)
-  - Jod LTS (`^22.x.x`)
-  - Latest (`>=24.x.x`)
+  - Jod LTS (`^22.24.0`)
+  - Krypton LTS (`^24.2.0`)
+  - Latest (`>=26.0.0`)
 
 Note that this template includes `.node-version`, `.nvmrc`, and
 `.tool-versions` files with specific Node.js versions. These files
-currently list `20.19.3`, so update them and this section as needed when
+currently list `22.24.0`, so update them and this section as needed when
 you start a new project.
 
 ## Development
