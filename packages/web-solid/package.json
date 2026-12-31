@@ -42,7 +42,7 @@
     "@solidjs/testing-library": "^0.8.10",
     "@tailwindcss/vite": "^4.3.3",
     "@testing-library/jest-dom": "^7.0.1",
-    "@types/node": "^24.0.10",
+    "@types/node": "^24.19.5",
     "@vitest/coverage-v8": "^5.1.2",
     "cpy-cli": "^5.0.0",
     "daisyui": "^5.0.43",
