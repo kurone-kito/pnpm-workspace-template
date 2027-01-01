@@ -3,6 +3,12 @@ onlyBuiltDependencies:
   - '@parcel/watcher'
   - '@tailwindcss/oxide'
   - esbuild
+packageExtensions:
+  # `unplugin-dts` needs the compiler API that TypeScript 7 no longer has. It
+  # falls back to this package, but does not depend on it by itself.
+  unplugin-dts:
+    dependencies:
+      '@typescript/typescript6': ^6.0.2
 packages:
   - packages/*
 shellEmulator: true
